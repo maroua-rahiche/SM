@@ -1,0 +1,83 @@
+{
+  "network": [
+    {
+      "question": "What does HTTP mean?",
+      "answers": ["HyperText Transfer Protocol", "High Transfer Text", "Home Tool Protocol", "Hyper Tool Program"],
+      "correct": 0
+    },
+    {
+      "question": "Which device connects networks?",
+      "answers": ["Router", "Keyboard", "Screen", "Printer"],
+      "correct": 0
+    },
+    {
+      "question": "What does IP stand for?",
+      "answers": ["Internet Protocol", "Internal Program", "Internet Program", "Input Protocol"],
+      "correct": 0
+    },
+    {
+      "question": "Which layer handles routing?",
+      "answers": ["Network layer", "Physical layer", "Session layer", "Application layer"],
+      "correct": 0
+    },
+    {
+      "question": "What is a MAC address?",
+      "answers": ["Hardware device identifier", "IP address type", "DNS record", "HTTP header"],
+      "correct": 0
+    }
+  ],
+  "http": [
+    {
+      "question": "What status code means 'Not Found'?",
+      "answers": ["404", "200", "500", "301"],
+      "correct": 0
+    },
+    {
+      "question": "Which HTTP method is used to send data?",
+      "answers": ["POST", "GET", "DELETE", "HEAD"],
+      "correct": 0
+    },
+    {
+      "question": "What does HTTPS add to HTTP?",
+      "answers": ["Encryption (SSL/TLS)", "Speed", "Compression", "Caching"],
+      "correct": 0
+    },
+    {
+      "question": "What does status 200 mean?",
+      "answers": ["OK / Success", "Not Found", "Server Error", "Redirect"],
+      "correct": 0
+    },
+    {
+      "question": "Which port does HTTP use by default?",
+      "answers": ["80", "443", "21", "22"],
+      "correct": 0
+    }
+  ],
+  "dns": [
+    {
+      "question": "What does DNS stand for?",
+      "answers": ["Domain Name System", "Data Network Service", "Digital Name Server", "Domain Net System"],
+      "correct": 0
+    },
+    {
+      "question": "What does DNS translate?",
+      "answers": ["Domain names to IP", "IP to MAC", "URL to HTML", "HTTP to HTTPS"],
+      "correct": 0
+    },
+    {
+      "question": "Which DNS record maps a domain to an IP?",
+      "answers": ["A record", "MX record", "CNAME", "TXT record"],
+      "correct": 0
+    },
+    {
+      "question": "What is a DNS resolver?",
+      "answers": ["Server that finds IP for domain", "Router firmware", "Browser plugin", "Firewall rule"],
+      "correct": 0
+    },
+    {
+      "question": "Which port does DNS use?",
+      "answers": ["53", "80", "443", "25"],
+      "correct": 0
+    }
+  ]
+}
